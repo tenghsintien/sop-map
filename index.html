@@ -210,22 +210,11 @@
   .step-list em { flex: none; font-style: normal; font-size: 11px; font-weight: 700; color: #9a3412; background: #ffedd5; border-radius: 999px; padding: 1px 6px; margin-top: 2px; }
   .legend { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
   .legend .sys { font-size: 12px; padding: 1px 8px; }
-  .toggle {
-    position: absolute;
-    right: -11px;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    border: 2px solid #fff;
-    color: #fff;
-    font-size: 14px;
-    line-height: 1;
-    cursor: pointer;
+  .node.is-on {
+    outline: none;
+    box-shadow: 0 10px 22px rgba(38, 38, 38, 0.18);
     z-index: 2;
   }
-  .node.is-on { outline: 2px solid var(--c); outline-offset: 2px; }
   .node.dim { opacity: 0.22; }
   .zoombar { display: flex; gap: 6px; flex: none; }
   .zoombar button, .toolbtn {
@@ -452,6 +441,12 @@ const SYSTEM_COLOR = {
   "EF": "#F6EBD4",
   "EIP": "#E4F0D6",
   "Moodle": "#E6E6E6"
+};
+const SYSTEM_COLOR_ON = {
+  "MY CRM": "#6AA8B0",
+  "EF": "#E0BE78",
+  "EIP": "#A8C97A",
+  "Moodle": "#B5B5B5"
 };
 const CAT_COLOR = {
   "cat-0": "#B7A99A",
@@ -1259,8 +1254,8 @@ function systemsForCard(n) {
   if (n.children) (n.children || []).forEach((child) => collectSystems(child, set));
   return SYSTEM_ORDER.filter((name) => set.has(name));
 }
-function nodeFill(names) {
-  const colors = names.map((name) => SYSTEM_COLOR[name]).filter(Boolean);
+function fillFrom(names, palette) {
+  const colors = names.map((name) => palette[name]).filter(Boolean);
   if (!colors.length) return "";
   if (colors.length === 1) return colors[0];
   const stops = colors.map((color, index) => {
@@ -1269,6 +1264,13 @@ function nodeFill(names) {
     return color + " " + start + "% " + end + "%";
   });
   return "linear-gradient(135deg, " + stops.join(", ") + ")";
+}
+function nodeFill(names) {
+  return fillFrom(names, SYSTEM_COLOR);
+}
+function selectedFill(node) {
+  if (node.id === "root") return "#4d6a70";
+  return fillFrom(node.systems || [], SYSTEM_COLOR_ON) || "#CDB892";
 }
 function addSystemTags(parent, names) {
   if (!names.length) return;
@@ -1305,21 +1307,6 @@ function drawNode(n, parent) {
   if (n.id !== "root") addSystemTags(main, systemsForCard(n));
   main.addEventListener("click", () => openNode(n.id));
   d.appendChild(main);
-  if (n.children && n.id !== "root") {
-    const t = document.createElement("button");
-    t.type = "button";
-    t.className = "toggle";
-    t.style.background = n.color;
-    t.textContent = expanded.has(n.id) ? "–" : "+";
-    t.title = expanded.has(n.id) ? "收合" : "展開";
-    t.addEventListener("click", (e) => {
-      e.stopPropagation();
-      if (expanded.has(n.id)) expanded.delete(n.id);
-      else expanded.add(n.id);
-      render();
-    });
-    d.appendChild(t);
-  }
   world.appendChild(d);
 }
 function applyScale() {
@@ -1345,8 +1332,11 @@ function applyNodeStyles() {
     const text = (node.title + (node.intro || "") + (node.rules || []).join("") + (node.systems || []).join("")).toLowerCase();
     const hit = q && text.includes(q);
     const dim = q ? !hit && id !== "root" : (allow && !allow.has(id));
-    el.classList.toggle("is-on", id === currentId);
+    const on = id === currentId;
+    el.classList.toggle("is-on", on);
     el.classList.toggle("dim", Boolean(dim));
+    if (node.id === "root") el.style.background = on ? selectedFill(node) : "";
+    else el.style.background = on ? selectedFill(node) : (nodeFill(node.systems || []) || "");
   });
 }
 function scrollToNode(n) {
