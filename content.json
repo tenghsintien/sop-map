@@ -30,82 +30,17 @@
       "system": "",
       "tags": ["新人必讀", "例行作業"],
       "status": "active",
-      "summary": "每週固定要做的四件事：回報技術性議題、雙逾期檢視、跨部門技術會議，以及在 MY CRM 更新 FCST 與收單狀態。",
-      "steps": [],
-      "rulesAndPendingSop": [],
-      "embeddedDocs": [],
-      "lastEditedBy": "System",
-      "updatedAt": "2026-12-07"
-    },
-    {
-      "id": "sop-0-1",
-      "parentId": "cat-0",
-      "code": "",
-      "title": "回報技術性議題",
-      "system": "",
-      "tags": ["例行作業"],
-      "status": "active",
-      "summary": "每週五 16:00 前（遇假日提前一天），確認專案是否有技術瓶頸，回填技術議題線上表單，提交至週一技術會議列管。",
+      "summary": "每週固定四件事：回報技術性議題、雙逾期檢視、跨部門技術會議，以及在 MY CRM 更新 FCST 與收單狀態。",
       "steps": [
-        { "id": "s-0-1-1", "text": "確認專案是否有技術瓶頸", "required": true },
-        { "id": "s-0-1-2", "text": "回填技術議題線上表單", "required": true },
-        { "id": "s-0-1-3", "text": "提交至週一技術會議列管", "required": true }
+        { "id": "s-0-1", "text": "每週五 16:00 前（遇假日提前一天）：確認專案是否有技術瓶頸，回填技術議題線上表單，提交至週一技術會議列管。", "required": true },
+        { "id": "s-0-2", "text": "每週五：檢視 Sales PM 發出的設備借用逾期與款項逾期清單，落實催還、轉單或帳款催收。", "required": true },
+        { "id": "s-0-3", "text": "每週一 10:30：若上週五有回報工程或技術議題，參加跨部門技術會議，與團隊集中研討處置。", "required": true },
+        { "id": "s-0-4", "text": "每週一 16:00 前：在 MY CRM 滾動更新未來 3 個月的 FCST 預測與收單狀態。", "required": true }
       ],
-      "rulesAndPendingSop": ["每週五 16:00 前完成。遇假日提前一天。"],
-      "embeddedDocs": [],
-      "lastEditedBy": "System",
-      "updatedAt": "2026-12-07"
-    },
-    {
-      "id": "sop-0-2",
-      "parentId": "cat-0",
-      "code": "",
-      "title": "雙逾期檢視",
-      "system": "",
-      "tags": ["例行作業"],
-      "status": "active",
-      "summary": "每週五固定檢視 Sales PM 發出的「設備借用逾期（On-loan overdue）」與「款項逾期（Payment overdue）」清單，落實催還、轉單或帳款催收。",
-      "steps": [
-        { "id": "s-0-2-1", "text": "檢視設備借用逾期清單，並催還或轉單", "required": true },
-        { "id": "s-0-2-2", "text": "檢視款項逾期清單，並做帳款催收", "required": true }
+      "rulesAndPendingSop": [
+        "上週五沒有回報技術議題，就不必參加週一技術會議。",
+        "雙逾期清單由 Sales PM 發出。"
       ],
-      "rulesAndPendingSop": ["每週五做雙逾期風控追蹤。清單由 Sales PM 發出。"],
-      "embeddedDocs": [],
-      "lastEditedBy": "System",
-      "updatedAt": "2026-12-07"
-    },
-    {
-      "id": "sop-0-3",
-      "parentId": "cat-0",
-      "code": "",
-      "title": "跨部門技術會議",
-      "system": "",
-      "tags": ["例行作業"],
-      "status": "active",
-      "summary": "每週一 10:30。若上週五有回報工程或技術議題，業務需參加此會議，與團隊集中研討處置。",
-      "steps": [
-        { "id": "s-0-3-1", "text": "上週五有回報工程或技術議題時，參加週一會議", "required": true },
-        { "id": "s-0-3-2", "text": "與團隊集中研討處置", "required": true }
-      ],
-      "rulesAndPendingSop": ["會議時間是每週一 10:30。上週五沒有回報技術議題，就不必參加。"],
-      "embeddedDocs": [],
-      "lastEditedBy": "System",
-      "updatedAt": "2026-12-07"
-    },
-    {
-      "id": "sop-0-4",
-      "parentId": "cat-0",
-      "code": "",
-      "title": "更新 FCST 與收單狀態",
-      "system": "MY CRM",
-      "tags": ["例行作業"],
-      "status": "active",
-      "summary": "每週一 16:00 前，必須在 MY CRM 滾動更新未來 3 個月的 FCST 預測與收單狀態。",
-      "steps": [
-        { "id": "s-0-4-1", "text": "在 MY CRM 更新未來 3 個月的 FCST 預測", "required": true },
-        { "id": "s-0-4-2", "text": "同步更新收單狀態", "required": true }
-      ],
-      "rulesAndPendingSop": ["每週一 16:00 前完成。"],
       "embeddedDocs": [],
       "lastEditedBy": "System",
       "updatedAt": "2026-12-07"
