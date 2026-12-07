@@ -200,7 +200,6 @@
     color: #262626;
   }
   .sys[data-sys="MY CRM"] { background: #D5EEF1; }
-  .sys[data-sys="MR CRM"] { background: #D3E4EE; }
   .sys[data-sys="EF"] { background: #F6EBD4; }
   .sys[data-sys="EIP"] { background: #E4F0D6; }
   .sys[data-sys="Moodle"] { background: #E6E6E6; }
@@ -406,7 +405,6 @@
       </div>
       <div class="legend" aria-label="系統顏色">
         <span class="sys" data-sys="MY CRM">MY CRM</span>
-        <span class="sys" data-sys="MR CRM">MR CRM</span>
         <span class="sys" data-sys="EF">EF</span>
         <span class="sys" data-sys="EIP">EIP</span>
         <span class="sys" data-sys="Moodle">Moodle</span>
@@ -448,10 +446,9 @@
 </div>
 <script>
 const NW = 210, NH = 112, COL_GAP = 16, ROW_GAP = 12, LEVEL_GAP = 36;
-const SYSTEM_ORDER = ["MY CRM", "MR CRM", "EF", "EIP", "Moodle"];
+const SYSTEM_ORDER = ["MY CRM", "EF", "EIP", "Moodle"];
 const SYSTEM_COLOR = {
   "MY CRM": "#D5EEF1",
-  "MR CRM": "#D3E4EE",
   "EF": "#F6EBD4",
   "EIP": "#E4F0D6",
   "Moodle": "#E6E6E6"
@@ -501,7 +498,7 @@ function toTree(doc) {
     if (!n.parentId) root = map[n.id];
     else if (map[n.parentId]) map[n.parentId].children.push(map[n.id]);
   });
-  if (root) root.source = "sop-nodes-3";
+  if (root) root.source = "sop-nodes-4";
   return root;
 }
 const FRAME = "SOP 框架.docx";
@@ -716,7 +713,7 @@ const SOP_DOC = {
       "parentId": "root",
       "code": "",
       "title": "報價、交易與財務審核",
-      "system": "MR CRM / MY CRM / EF",
+      "system": "MY CRM / EF",
       "tags": ["核心流程"],
       "status": "active",
       "summary": "報價、訂單、特價申請、信用額度申請、借用、用印。",
@@ -731,17 +728,16 @@ const SOP_DOC = {
       "parentId": "cat-2",
       "code": "",
       "title": "報價（備品、配件、手臂）",
-      "system": "MR CRM",
+      "system": "MY CRM",
       "tags": ["新人必讀"],
-      "status": "pending_info",
+      "status": "active",
       "summary": "分為機器手臂本體（Robot）、配件（Accessory）和備品（Spare part）的報價單製作。",
       "steps": [
         { "id": "s-2-1-1", "text": "手臂、配件、備品分開製作報價單", "required": true },
         { "id": "s-2-1-2", "text": "選料號時以料號差異為準", "required": true }
       ],
       "rulesAndPendingSop": [
-        "對應 SOP：報價單製作 SOP（尤其選料號，料號不同的地方）。",
-        "待確認：框架寫的系統是 MR CRM，並註記要確認是否與 MY CRM 為同一系統。"
+        "對應 SOP：報價單製作 SOP（尤其選料號，料號不同的地方）。"
       ],
       "embeddedDocs": [
         { "title": "開立報價單.pptx", "url": "流程ppt/開立報價單.pptx", "type": "ppt" }
@@ -1813,7 +1809,7 @@ function stripEmbedNotes(node) {
   (node.children || []).forEach(stripEmbedNotes);
 }
 function acceptTree(tree) {
-  return !!(tree && tree.id === "root" && tree.source === "sop-nodes-3");
+  return !!(tree && tree.id === "root" && tree.source === "sop-nodes-4");
 }
 function asTree(raw) {
   if (!raw || typeof raw !== "object") return null;
