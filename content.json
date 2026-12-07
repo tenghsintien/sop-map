@@ -1,0 +1,630 @@
+{
+  "meta": {
+    "title": "業務與內部作業標準流程（SOP）心智圖",
+    "version": "1.3.0",
+    "lastUpdatedBy": "System Init",
+    "lastUpdatedAt": "2026-12-07T15:55:00+08:00"
+  },
+  "rootId": "root",
+  "nodes": [
+    {
+      "id": "root",
+      "parentId": null,
+      "code": "",
+      "title": "業務與內部作業標準流程",
+      "system": "全系統總覽",
+      "tags": ["新人必讀"],
+      "status": "active",
+      "summary": "依《SOP 框架》分成六類：業務必須要知道的大小事、銷售與專案推動、報價交易與財務審核、經銷商與通路管理、內部行政與資源申請、行銷推廣與教育訓練。",
+      "steps": [],
+      "rulesAndPendingSop": [],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cat-0",
+      "parentId": "root",
+      "code": "",
+      "title": "業務必須要知道的大小事",
+      "system": "",
+      "tags": ["新人必讀", "例行作業"],
+      "status": "active",
+      "summary": "每週固定要做的四件事：回報技術性議題、雙逾期檢視、跨部門技術會議，以及在 MY CRM 更新 FCST 與收單狀態。",
+      "steps": [],
+      "rulesAndPendingSop": [],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-0-1",
+      "parentId": "cat-0",
+      "code": "",
+      "title": "回報技術性議題",
+      "system": "",
+      "tags": ["例行作業"],
+      "status": "active",
+      "summary": "每週五 16:00 前（遇假日提前一天），確認專案是否有技術瓶頸，回填技術議題線上表單，提交至週一技術會議列管。",
+      "steps": [
+        { "id": "s-0-1-1", "text": "確認專案是否有技術瓶頸", "required": true },
+        { "id": "s-0-1-2", "text": "回填技術議題線上表單", "required": true },
+        { "id": "s-0-1-3", "text": "提交至週一技術會議列管", "required": true }
+      ],
+      "rulesAndPendingSop": ["每週五 16:00 前完成。遇假日提前一天。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-0-2",
+      "parentId": "cat-0",
+      "code": "",
+      "title": "雙逾期檢視",
+      "system": "",
+      "tags": ["例行作業"],
+      "status": "active",
+      "summary": "每週五固定檢視 Sales PM 發出的「設備借用逾期（On-loan overdue）」與「款項逾期（Payment overdue）」清單，落實催還、轉單或帳款催收。",
+      "steps": [
+        { "id": "s-0-2-1", "text": "檢視設備借用逾期清單，並催還或轉單", "required": true },
+        { "id": "s-0-2-2", "text": "檢視款項逾期清單，並做帳款催收", "required": true }
+      ],
+      "rulesAndPendingSop": ["每週五做雙逾期風控追蹤。清單由 Sales PM 發出。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-0-3",
+      "parentId": "cat-0",
+      "code": "",
+      "title": "跨部門技術會議",
+      "system": "",
+      "tags": ["例行作業"],
+      "status": "active",
+      "summary": "每週一 10:30。若上週五有回報工程或技術議題，業務需參加此會議，與團隊集中研討處置。",
+      "steps": [
+        { "id": "s-0-3-1", "text": "上週五有回報工程或技術議題時，參加週一會議", "required": true },
+        { "id": "s-0-3-2", "text": "與團隊集中研討處置", "required": true }
+      ],
+      "rulesAndPendingSop": ["會議時間是每週一 10:30。上週五沒有回報技術議題，就不必參加。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-0-4",
+      "parentId": "cat-0",
+      "code": "",
+      "title": "更新 FCST 與收單狀態",
+      "system": "MY CRM",
+      "tags": ["例行作業"],
+      "status": "active",
+      "summary": "每週一 16:00 前，必須在 MY CRM 滾動更新未來 3 個月的 FCST 預測與收單狀態。",
+      "steps": [
+        { "id": "s-0-4-1", "text": "在 MY CRM 更新未來 3 個月的 FCST 預測", "required": true },
+        { "id": "s-0-4-2", "text": "同步更新收單狀態", "required": true }
+      ],
+      "rulesAndPendingSop": ["每週一 16:00 前完成。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cat-1",
+      "parentId": "root",
+      "code": "",
+      "title": "銷售與專案推動",
+      "system": "MY CRM",
+      "tags": ["核心流程"],
+      "status": "active",
+      "summary": "商機、專案、會議記錄，以及報告 FCST。這四項都使用 MY CRM。",
+      "steps": [],
+      "rulesAndPendingSop": [],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-1-1",
+      "parentId": "cat-1",
+      "code": "",
+      "title": "商機",
+      "system": "MY CRM",
+      "tags": ["新人必讀", "需審批"],
+      "status": "active",
+      "summary": "包含客戶主動聯繫與經銷商註冊。取得商機後需於 CRM 系統中註冊商機九宮格。若為經銷商案件，則於會議後將經銷商登錄之案件提交內部審批，核准後再轉為正式專案。",
+      "steps": [
+        { "id": "s-1-1-1", "text": "取得客戶主動聯繫或經銷商註冊的商機", "required": true },
+        { "id": "s-1-1-2", "text": "在 MY CRM 註冊商機九宮格", "required": true },
+        { "id": "s-1-1-3", "text": "經銷商案件於會議後提交內部審批", "required": false },
+        { "id": "s-1-1-4", "text": "核准後轉為正式專案", "required": true }
+      ],
+      "rulesAndPendingSop": ["對應 SOP：商機註冊 + 轉專案 SOP。"],
+      "embeddedDocs": [
+        { "title": "新商機建立.pptx", "url": "流程ppt/新商機建立.pptx", "type": "ppt" }
+      ],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-1-2",
+      "parentId": "cat-1",
+      "code": "",
+      "title": "專案",
+      "system": "MY CRM",
+      "tags": ["新人必讀"],
+      "status": "active",
+      "summary": "將確認後的商機轉換為專案進行深度追蹤，或是 DA 客戶的新專案註冊。",
+      "steps": [
+        { "id": "s-1-2-1", "text": "把確認後的商機轉成專案做深度追蹤", "required": true },
+        { "id": "s-1-2-2", "text": "DA 客戶的新專案也在這項註冊", "required": false }
+      ],
+      "rulesAndPendingSop": ["對應 SOP：新專案註冊 SOP。"],
+      "embeddedDocs": [
+        { "title": "建立客戶及會議紀錄.pptx", "url": "流程ppt/建立客戶及會議紀錄.pptx", "type": "ppt" }
+      ],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-1-3",
+      "parentId": "cat-1",
+      "code": "",
+      "title": "會議記錄",
+      "system": "MY CRM",
+      "tags": ["例行作業"],
+      "status": "active",
+      "summary": "線上或實體會議（包含經銷商雙週／月會）結束後均需撰寫會議紀錄，明確記載會議討論重點並列出待辦事項，進行後續的進度追蹤。",
+      "steps": [
+        { "id": "s-1-3-1", "text": "會議結束後撰寫會議紀錄", "required": true },
+        { "id": "s-1-3-2", "text": "記載討論重點，並列出待辦事項做後續追蹤", "required": true }
+      ],
+      "rulesAndPendingSop": ["對應 SOP：會議記錄 SOP。"],
+      "embeddedDocs": [
+        { "title": "建立客戶及會議紀錄.pptx", "url": "流程ppt/建立客戶及會議紀錄.pptx", "type": "ppt" }
+      ],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-1-4",
+      "parentId": "cat-1",
+      "code": "",
+      "title": "報告 FCST",
+      "system": "MY CRM",
+      "tags": ["待補充"],
+      "status": "pending_info",
+      "summary": "使用 MY CRM。框架尚未寫作業說明。",
+      "steps": [],
+      "rulesAndPendingSop": ["待補充：FCST 提報頻率、欄位填寫與操作 SOP。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cat-2",
+      "parentId": "root",
+      "code": "",
+      "title": "報價、交易與財務審核",
+      "system": "MR CRM / MY CRM / EF",
+      "tags": ["核心流程"],
+      "status": "active",
+      "summary": "報價、訂單、特價申請、信用額度申請、借用、用印。",
+      "steps": [],
+      "rulesAndPendingSop": [],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-2-1",
+      "parentId": "cat-2",
+      "code": "",
+      "title": "報價（備品、配件、手臂）",
+      "system": "MR CRM",
+      "tags": ["新人必讀"],
+      "status": "pending_info",
+      "summary": "分為機器手臂本體（Robot）、配件（Accessory）和備品（Spare part）的報價單製作。",
+      "steps": [
+        { "id": "s-2-1-1", "text": "手臂、配件、備品分開製作報價單", "required": true },
+        { "id": "s-2-1-2", "text": "選料號時以料號差異為準", "required": true }
+      ],
+      "rulesAndPendingSop": [
+        "對應 SOP：報價單製作 SOP（尤其選料號，料號不同的地方）。",
+        "待確認：框架寫的系統是 MR CRM，並註記要確認是否與 MY CRM 為同一系統。"
+      ],
+      "embeddedDocs": [
+        { "title": "開立報價單.pptx", "url": "流程ppt/開立報價單.pptx", "type": "ppt" }
+      ],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-2-4",
+      "parentId": "cat-2",
+      "code": "",
+      "title": "訂單",
+      "system": "MY CRM",
+      "tags": ["核心流程"],
+      "status": "pending_info",
+      "summary": "收單後，確認訂單產品、價格、交易條件與收貨細節。合約若未於三個月內簽署完成，公司將停止出貨。Robot 與 Accessory 需轉信給 PM 並更新 FCST；Spare part 需確認訂單產品、價格、交易條件與收貨細節，製作 R/S，附上報價單與 PO，寄信通知 AS。",
+      "steps": [
+        { "id": "s-2-4-1", "text": "確認產品、價格、交易條件與收貨細節", "required": true },
+        { "id": "s-2-4-2", "text": "Robot、Accessory：轉信給 PM，並更新 FCST", "required": true },
+        { "id": "s-2-4-3", "text": "Spare part：製作 R/S，附上報價單與 PO，寄信通知 AS", "required": true }
+      ],
+      "rulesAndPendingSop": [
+        "合約未於三個月內簽署完成，公司將停止出貨。",
+        "待補充：訂單確認項目、轉信給 PM 或 AS、更新 FCST SOP。"
+      ],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-2-2",
+      "parentId": "cat-2",
+      "code": "",
+      "title": "特價申請",
+      "system": "EF",
+      "tags": ["需審批"],
+      "status": "pending_info",
+      "summary": "針對 GA 客戶、大額採購或面臨對手低價競爭的情境，需填寫 EF 特價申請表（SA0003）。業務需拆解 BOM 結構（評估關稅、運費與手臂價格）並進行 Margin 分析（檢視毛利是否低於 20%）。議價優先採 Credit Note 方式折抵，必要時須提供終端 PO 做為佐證，簽核核准後方可發放報價單。若 PO 下單金額同年度價格，僅特價金額用 Credit Note，可不另做報價單；若 PO 下單金額已使用特價，依規定辦理。",
+      "steps": [
+        { "id": "s-2-2-1", "text": "於 EF 填寫特價申請表 SA0003", "required": true },
+        { "id": "s-2-2-2", "text": "拆解 BOM：關稅、運費、手臂價格，並檢視毛利是否低於 20%", "required": true },
+        { "id": "s-2-2-3", "text": "議價優先 Credit Note，必要時提供終端 PO", "required": true },
+        { "id": "s-2-2-4", "text": "簽核核准後才發放報價單", "required": true }
+      ],
+      "rulesAndPendingSop": [
+        "PO 下單金額若同年度價格，僅特價金額用 Credit Note，可不另做報價單。",
+        "PO 下單金額若已使用特價，依規定辦理。",
+        "待補充：特價申請內容 SOP，含 PO 下單金額已使用特價時的後續處理。"
+      ],
+      "embeddedDocs": [
+        { "title": "特價申請寶典.docx", "url": "特價申請寶典.docx", "type": "doc" }
+      ],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-2-3",
+      "parentId": "cat-2",
+      "code": "",
+      "title": "信用額度申請",
+      "system": "EF",
+      "tags": ["財務風控", "需審批"],
+      "status": "pending_info",
+      "summary": "使用 EF（SA0008）。針對新客戶或放大交易規模之舊客戶，進行財務風險評估與信用額度（Credit Limit）簽核申請，防範後續款項逾期與賒銷風險。需跟客戶索取財報。",
+      "steps": [
+        { "id": "s-2-3-1", "text": "確認是新客戶，或要放大交易規模的舊客戶", "required": true },
+        { "id": "s-2-3-2", "text": "向客戶索取財報", "required": true },
+        { "id": "s-2-3-3", "text": "於 EF 送出 SA0008 信用額度簽核", "required": true }
+      ],
+      "rulesAndPendingSop": ["待補充：信用額度審核標準、財報繳交規範與操作 SOP。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-2-5",
+      "parentId": "cat-2",
+      "code": "",
+      "title": "借用",
+      "system": "MY CRM",
+      "tags": ["例行作業"],
+      "status": "pending_info",
+      "summary": "因應測試或展示需求，確認庫存（新機／舊機／整新機）後，需確認是否簽署借用主約、附約借用單及保管條，並釐清運費責任（預設由客戶負擔）。業務需於每週五檢視借用逾期（On-loan）報告並進行催還。",
+      "steps": [
+        { "id": "s-2-5-1", "text": "確認庫存是新機、舊機或整新機", "required": true },
+        { "id": "s-2-5-2", "text": "確認是否簽署借用主約、附約借用單及保管條", "required": true },
+        { "id": "s-2-5-3", "text": "運費預設由客戶負擔", "required": true },
+        { "id": "s-2-5-4", "text": "每週五檢視借用逾期報告並催還", "required": true }
+      ],
+      "rulesAndPendingSop": ["待確認：DA 保管條的適用條件。對應 SOP 是借用新機／舊機／整新機 SOP，含這個待確認情境。"],
+      "embeddedDocs": [
+        { "title": "4.圖檔流程.pptx", "url": "流程ppt/4.圖檔流程.pptx", "type": "ppt" }
+      ],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-2-6",
+      "parentId": "cat-2",
+      "code": "",
+      "title": "用印",
+      "system": "MY CRM",
+      "tags": ["需審批"],
+      "status": "pending_info",
+      "summary": "針對正式商務合約、保密協定（NDA）、特價協議或正式公文，提交內部行政用印簽核流程。",
+      "steps": [
+        { "id": "s-2-6-1", "text": "確認文件是正式合約、NDA、特價協議或正式公文", "required": true },
+        { "id": "s-2-6-2", "text": "提交內部行政用印簽核", "required": true }
+      ],
+      "rulesAndPendingSop": ["待補充：不同情況用印 SOP，需列出有哪些用印情境與對應簽核、附件要求。"],
+      "embeddedDocs": [
+        { "title": "用印申請.pptx", "url": "流程ppt/用印申請.pptx", "type": "ppt" }
+      ],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cat-3",
+      "parentId": "root",
+      "code": "",
+      "title": "經銷商與通路管理",
+      "system": "EF",
+      "tags": ["核心流程"],
+      "status": "active",
+      "summary": "先走經銷商經營總覽，再依階段使用 EF：二階表格 SA010、上官網 SA004、續約 SA005、下架 SA006。經營總覽的系統框架尚未確認。",
+      "steps": [],
+      "rulesAndPendingSop": [],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-3-1",
+      "parentId": "cat-3",
+      "code": "",
+      "title": "經銷商經營總覽",
+      "system": "",
+      "tags": ["新人必讀", "待補充"],
+      "status": "pending_info",
+      "summary": "經銷商經營完整流程為：評估二階表格，簽約通過，說明月會及專案註冊機制，安排業務訓練（公司產品介紹），安排 BDC／AS 資源政策說明，安排技術受訓，年度審核續約條件，再到下架。",
+      "steps": [
+        { "id": "s-3-1-1", "text": "評估二階表格", "required": true },
+        { "id": "s-3-1-2", "text": "簽約通過", "required": true },
+        { "id": "s-3-1-3", "text": "說明月會及專案註冊機制", "required": true },
+        { "id": "s-3-1-4", "text": "安排業務訓練（公司產品介紹）", "required": true },
+        { "id": "s-3-1-5", "text": "安排 BDC／AS 資源政策說明", "required": true },
+        { "id": "s-3-1-6", "text": "安排技術受訓", "required": true },
+        { "id": "s-3-1-7", "text": "年度審核續約條件", "required": true },
+        { "id": "s-3-1-8", "text": "未達標或終止合作才走下架", "required": false }
+      ],
+      "rulesAndPendingSop": [
+        "待確認：這項使用哪個系統。",
+        "待補充：各階段權責與交接 SOP。"
+      ],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-3-2",
+      "parentId": "cat-3",
+      "code": "",
+      "title": "經銷商二階表格",
+      "system": "EF",
+      "tags": ["需審批"],
+      "status": "pending_info",
+      "summary": "使用 EF（SA010）。進行經銷商資歷與團隊規模審查（如公司人數 50 人以上或工程團隊 20～30 人可提出討論），填寫經銷商二階評估表格並完成內部簽核。",
+      "steps": [
+        { "id": "s-3-2-1", "text": "核對人數或工程規模是否達到可討論門檻", "required": true },
+        { "id": "s-3-2-2", "text": "於 EF 填寫二階評估表 SA010 並完成簽核", "required": true }
+      ],
+      "rulesAndPendingSop": ["待補充：評估門檻、附檔與簽核 SOP。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-3-3",
+      "parentId": "cat-3",
+      "code": "",
+      "title": "經銷商上官網",
+      "system": "EF",
+      "tags": ["需審批"],
+      "status": "pending_info",
+      "summary": "使用 EF（SA004）。經銷商完成資格審查（購買 DEMO 機、維修訓練完成）後，通知 BDC 上架官網，提供終端客戶查詢。",
+      "steps": [
+        { "id": "s-3-3-1", "text": "確認已購買 DEMO 機，且維修訓練完成", "required": true },
+        { "id": "s-3-3-2", "text": "通知 BDC 上架官網", "required": true }
+      ],
+      "rulesAndPendingSop": ["待補充：資格查核清單與 BDC 提報 SOP。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-3-4",
+      "parentId": "cat-3",
+      "code": "",
+      "title": "經銷商續約",
+      "system": "EF",
+      "tags": ["例行作業"],
+      "status": "pending_info",
+      "summary": "使用 EF（SA005）。於定期會議中檢視經銷商建置狀態（DS Setup Status）與年度業績達標狀況，辦理經銷合約續約。",
+      "steps": [
+        { "id": "s-3-4-1", "text": "在定期會議檢視 DS Setup Status 與年度業績", "required": true },
+        { "id": "s-3-4-2", "text": "達標後於 EF 辦理 SA005 續約", "required": true }
+      ],
+      "rulesAndPendingSop": ["待補充：續約檢核指標與提報時程 SOP。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-3-5",
+      "parentId": "cat-3",
+      "code": "",
+      "title": "經銷商下架",
+      "system": "EF",
+      "tags": ["需審批"],
+      "status": "pending_info",
+      "summary": "使用 EF（SA006）。針對未達業績考核標準、違規跨區銷售或合作終止之經銷商，執行官網資訊下架與經銷權限終止。",
+      "steps": [
+        { "id": "s-3-5-1", "text": "確認是未達業績、跨區銷售或合作終止", "required": true },
+        { "id": "s-3-5-2", "text": "於 EF 辦理 SA006，下架官網並終止經銷權限", "required": true }
+      ],
+      "rulesAndPendingSop": ["待補充：下架通知、交接與權限關閉 SOP。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cat-4",
+      "parentId": "root",
+      "code": "",
+      "title": "內部行政與資源申請",
+      "system": "EIP / EF",
+      "tags": ["例行作業"],
+      "status": "active",
+      "summary": "出差申請使用 EIP。請款、公務車申請、訪客車位申請使用 EF。",
+      "steps": [],
+      "rulesAndPendingSop": [],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-4-1",
+      "parentId": "cat-4",
+      "code": "",
+      "title": "出差申請",
+      "system": "EIP",
+      "tags": ["新人必讀"],
+      "status": "pending_info",
+      "summary": "出差前兩週提出申請單並附上行程計畫，與主管開會 Review 客戶清單，並向指定旅行社詢問機票票價；出發前需預先處理特價、解決技術議題並準備伴手禮或行銷品。",
+      "steps": [
+        { "id": "s-4-1-1", "text": "提前兩週提出申請單，並附行程計畫", "required": true },
+        { "id": "s-4-1-2", "text": "與主管 Review 客戶清單，並向指定旅行社詢問機票票價", "required": true },
+        { "id": "s-4-1-3", "text": "出發前處理特價、解決技術議題，並準備伴手禮或行銷品", "required": true }
+      ],
+      "rulesAndPendingSop": ["待確認：出差事前準備及客戶表格，各區是否統一。"],
+      "embeddedDocs": [
+        { "title": "外勤填寫須知.pptx", "url": "流程ppt/外勤填寫須知.pptx", "type": "ppt" }
+      ],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-4-2",
+      "parentId": "cat-4",
+      "code": "",
+      "title": "請款",
+      "system": "EF",
+      "tags": ["例行作業"],
+      "status": "pending_info",
+      "summary": "使用 EF。辦理日常業務費用與出差費用之請款核銷。一般交際費用（如請客戶喝飲料或咖啡）無需事前報備，請款時備註客戶名稱、職稱及我方出席人員即可報銷。",
+      "steps": [
+        { "id": "s-4-2-1", "text": "依費用種類辦理日常業務費用或出差費用", "required": true },
+        { "id": "s-4-2-2", "text": "請款備註客戶名稱、職稱及我方出席人員", "required": true }
+      ],
+      "rulesAndPendingSop": [
+        "請客戶喝飲料或咖啡無需事前報備。",
+        "待補充：憑證規範、核銷期限與上限 SOP。"
+      ],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-4-3",
+      "parentId": "cat-4",
+      "code": "",
+      "title": "公務車申請",
+      "system": "EF",
+      "tags": ["例行作業"],
+      "status": "pending_info",
+      "summary": "使用 EF（AD002）。因應拜訪客戶、運送借用設備或廠區接待，預先向內部提出公務車輛派車與使用申請。",
+      "steps": [
+        { "id": "s-4-3-1", "text": "確認用途是拜訪客戶、運送借用設備或廠區接待", "required": true },
+        { "id": "s-4-3-2", "text": "事先於 EF 提出 AD002 派車與使用申請", "required": true }
+      ],
+      "rulesAndPendingSop": ["待補充：派車申請時限、用車與歸還 SOP。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-4-4",
+      "parentId": "cat-4",
+      "code": "",
+      "title": "訪客車位申請",
+      "system": "EF",
+      "tags": ["例行作業"],
+      "status": "pending_info",
+      "summary": "使用 EF（AD009）。於客戶或合作夥伴前來公司開會、參觀或進行設備廠驗前，預先向內部行政單位登記預留訪客專用車位。",
+      "steps": [
+        { "id": "s-4-4-1", "text": "來訪前於 EF 登記 AD009，預留訪客車位", "required": true }
+      ],
+      "rulesAndPendingSop": ["待補充：預約時限與現場引導 SOP。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cat-5",
+      "parentId": "root",
+      "code": "",
+      "title": "行銷推廣與教育訓練",
+      "system": "MY CRM / EF / Moodle",
+      "tags": ["核心流程"],
+      "status": "active",
+      "summary": "行銷活動註冊與經費申請、工廠參觀申請、受訓。受訓的對應 SOP 名稱是官網及行銷資源查找 SOP。",
+      "steps": [],
+      "rulesAndPendingSop": [],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-5-1",
+      "parentId": "cat-5",
+      "code": "",
+      "title": "行銷活動註冊＋經費申請",
+      "system": "MY CRM / EF",
+      "tags": ["需審批"],
+      "status": "active",
+      "summary": "針對經銷商聯合展覽、區域推廣活動或行銷贊助，前一年度先註冊活動名稱；活動後提出經費核銷申請與內部審批。",
+      "steps": [
+        { "id": "s-5-1-1", "text": "前一年度先在 MY CRM 註冊活動名稱", "required": true },
+        { "id": "s-5-1-2", "text": "活動結束後於 EF 提出經費核銷與內部審批", "required": true }
+      ],
+      "rulesAndPendingSop": ["對應 SOP：CRM 註冊活動 + EF 經費申請 SOP。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-5-2",
+      "parentId": "cat-5",
+      "code": "",
+      "title": "工廠參觀申請",
+      "system": "EF",
+      "tags": ["需審批"],
+      "status": "active",
+      "summary": "使用 EF（SA002）。接待重點客戶或貴賓參觀原廠前，提出工廠參觀申請，協調產線導覽人員、會議室與安全防護配備。",
+      "steps": [
+        { "id": "s-5-2-1", "text": "參觀前提出工廠參觀申請", "required": true },
+        { "id": "s-5-2-2", "text": "協調產線導覽人員、會議室與安全防護配備", "required": true }
+      ],
+      "rulesAndPendingSop": ["對應 SOP：EF 工廠參觀申請 SOP。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sop-5-3",
+      "parentId": "cat-5",
+      "code": "",
+      "title": "受訓",
+      "system": "Moodle",
+      "tags": ["例行作業"],
+      "status": "pending_info",
+      "summary": "使用 Moodle。包含業務人員參加內部產品與技術訓練；若為客戶教育訓練（TC），需先至 Moodle 查詢排課時段，取得客戶名單後進行登錄，經 TC 單位回覆確認後方完成登錄。",
+      "steps": [
+        { "id": "s-5-3-1", "text": "內部受訓參加產品與技術訓練", "required": false },
+        { "id": "s-5-3-2", "text": "客戶訓練先到 Moodle 查詢排課時段", "required": true },
+        { "id": "s-5-3-3", "text": "取得客戶名單後再登錄", "required": true },
+        { "id": "s-5-3-4", "text": "經 TC 單位回覆確認後才算完成登錄", "required": true }
+      ],
+      "rulesAndPendingSop": ["對應 SOP：官網及行銷資源查找 SOP。另含客戶 TC 登錄與內部受訓 SOP，這部分待補充。"],
+      "embeddedDocs": [],
+      "lastEditedBy": "System",
+      "updatedAt": "2026-12-07"
+    }
+  ]
+}
